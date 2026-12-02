@@ -318,7 +318,7 @@ As imagens dos Pokémon são as artes oficiais do repositório [PokeAPI/sprites]
 
 | Nome | GitHub |
 | --- | --- |
-| _Integrante 1_ | _@usuario_ |
-| _Integrante 2_ | _@usuario_ |
+| _Arthur Gabriel de Oliveira_ | _@arturity7_ |
+| _Pedro Felipe Bastos_ | _@PedroFelipeBastos_ |
 
 Desenvolvido em *Pair Programming*.
