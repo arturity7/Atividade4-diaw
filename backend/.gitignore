@@ -1,0 +1,20 @@
+# Credenciais
+.env
+
+# Maven / build
+target/
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.sts4-cache/
+
+# SO
+.DS_Store
+Thumbs.db

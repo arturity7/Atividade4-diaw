@@ -1,0 +1,126 @@
+.pokemon-form {
+  padding: 24px 26px 22px;
+}
+
+.pokemon-form h2 {
+  margin-bottom: 18px;
+  padding-right: 40px;
+}
+
+.pokemon-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.pokemon-form input,
+.pokemon-form select {
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.pokemon-form input:focus,
+.pokemon-form select:focus {
+  outline: 2px solid var(--red);
+  outline-offset: 0;
+}
+
+.pokemon-form input:disabled {
+  opacity: 0.7;
+}
+
+.pokemon-form__grid {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 20px;
+}
+
+.pokemon-form__preview {
+  --preview-color: var(--red);
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 18px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--preview-color) 45%, transparent), var(--surface-2) 72%);
+}
+
+.pokemon-form__preview img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.pokemon-form__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.pokemon-form__full {
+  grid-column: 1 / -1;
+}
+
+.pokemon-form__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 24px;
+  margin: 20px 0 0;
+  padding: 14px 16px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.pokemon-form__stats legend {
+  padding: 0 6px;
+  font-weight: 700;
+}
+
+.pokemon-form label.pokemon-form__stat {
+  display: grid;
+  grid-template-columns: 1fr 72px;
+  align-items: center;
+  gap: 4px 10px;
+}
+
+.pokemon-form__stat span {
+  grid-column: 1 / -1;
+}
+
+.pokemon-form__stat input[type='range'] {
+  padding: 0;
+  accent-color: var(--red);
+  background: transparent;
+  border: none;
+}
+
+.pokemon-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+@media (max-width: 680px) {
+  .pokemon-form__grid,
+  .pokemon-form__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pokemon-form__preview {
+    width: 140px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .pokemon-form__fields {
+    grid-template-columns: 1fr;
+  }
+}

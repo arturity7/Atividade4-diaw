@@ -1,0 +1,15 @@
+# Credenciais (nunca enviar para o GitHub)
+.env
+**/.env
+
+# Dependências e builds
+node_modules/
+frontend/dist/
+backend/target/
+
+# IDEs / SO
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

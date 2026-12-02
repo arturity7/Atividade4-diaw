@@ -1,0 +1,62 @@
+### Requisições de exemplo (VS Code REST Client / IntelliJ HTTP Client)
+### Também podem ser reproduzidas no Postman, Insomnia ou Thunder Client.
+
+@baseUrl = http://localhost:8080/api
+
+### Lista todos os Pokémon
+GET {{baseUrl}}/pokemons
+
+### Busca por nome (ou número) através da API
+GET {{baseUrl}}/pokemons?search=char
+
+### Filtra por tipo
+GET {{baseUrl}}/pokemons?type=Fire
+
+### Busca um Pokémon pelo ID
+GET {{baseUrl}}/pokemons/25
+
+### Treinadores que possuem o Pokémon
+GET {{baseUrl}}/pokemons/25/trainers
+
+### Cadastra um Pokémon (id opcional: sem ele, usa o próximo número livre)
+POST {{baseUrl}}/pokemons
+Content-Type: application/json
+
+{
+  "id": 152,
+  "name": "Chikorita",
+  "hp": 45,
+  "attack": 49,
+  "defense": 65,
+  "specialAttack": 49,
+  "specialDefense": 65,
+  "speed": 45,
+  "types": ["Grass"]
+}
+
+### Atualiza um Pokémon
+PUT {{baseUrl}}/pokemons/152
+Content-Type: application/json
+
+{
+  "name": "Chikorita",
+  "hp": 50,
+  "attack": 49,
+  "defense": 65,
+  "specialAttack": 49,
+  "specialDefense": 65,
+  "speed": 45,
+  "types": ["Grass"]
+}
+
+### Remove um Pokémon
+DELETE {{baseUrl}}/pokemons/152
+
+### Lista os tipos
+GET {{baseUrl}}/types
+
+### Lista os treinadores (com os Pokémon de cada um)
+GET {{baseUrl}}/trainers
+
+### Busca um treinador
+GET {{baseUrl}}/trainers/1

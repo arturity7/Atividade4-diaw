@@ -1,0 +1,14 @@
+# Opcional: sobe um MongoDB local para desenvolvimento (alternativa ao MongoDB Atlas).
+#   docker compose up -d
+# A API usa mongodb://localhost:27017/pokedex quando MONGODB_URI não está definida.
+services:
+  mongodb:
+    image: mongo:8
+    container_name: pokedex-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - pokedex-mongo-data:/data/db
+
+volumes:
+  pokedex-mongo-data:

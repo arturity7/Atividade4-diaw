@@ -1,0 +1,170 @@
+:root {
+  --red: #e3350d;
+  --red-dark: #b3260a;
+  --bg: #f3f4f8;
+  --bg-pattern: rgba(227, 53, 13, 0.05);
+  --surface: #ffffff;
+  --surface-2: #f0f1f6;
+  --text: #1f2133;
+  --muted: #6b6f85;
+  --border: #e1e3ec;
+  --shadow: 0 6px 20px rgba(31, 33, 51, 0.08);
+  --shadow-hover: 0 14px 34px rgba(31, 33, 51, 0.18);
+  --radius: 18px;
+
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme='dark'] {
+  --bg: #12131c;
+  --bg-pattern: rgba(255, 255, 255, 0.025);
+  --surface: #1d1f2d;
+  --surface-2: #272a3c;
+  --text: #eceef7;
+  --muted: #9a9fb8;
+  --border: #31344a;
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 14px 34px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20px 20px, var(--bg-pattern) 6px, transparent 7px) 0 0 / 40px 40px,
+    var(--bg);
+  transition: background-color 0.25s, color 0.25s;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+:focus-visible {
+  outline: 3px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--red);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-weight: 600;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+  white-space: nowrap;
+}
+
+.btn:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.btn--primary {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.btn--primary:not(:disabled):hover {
+  background: var(--red-dark);
+}
+
+.btn--danger {
+  background: #fff1ef;
+  border-color: #f4b8ab;
+  color: #b3260a;
+}
+
+:root[data-theme='dark'] .btn--danger {
+  background: #3a1d19;
+  border-color: #6b2c21;
+  color: #ff9a85;
+}
+
+.btn--ghost {
+  background: var(--surface);
+}
+
+/* Badge de tipo (usado no card, nos detalhes e nos treinadores) */
+.type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--type-color);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
+}
+
+.type-badge--small {
+  padding: 2px 9px;
+  font-size: 0.75rem;
+}
+
+.form-error {
+  margin: 12px 0 0;
+  padding: 10px 14px 10px 30px;
+  border-radius: 12px;
+  background: #fff1ef;
+  color: #b3260a;
+  font-size: 0.9rem;
+}
+
+p.form-error {
+  padding-left: 14px;
+}
+
+:root[data-theme='dark'] .form-error {
+  background: #3a1d19;
+  color: #ff9a85;
+}
