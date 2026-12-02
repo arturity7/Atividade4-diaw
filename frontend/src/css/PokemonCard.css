@@ -3,103 +3,57 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
-  padding: 16px 14px 14px;
+  gap: 6px;
+  padding: 12px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background:
-    linear-gradient(160deg, color-mix(in srgb, var(--card-color) 28%, transparent), transparent 55%),
-    var(--surface);
-  box-shadow: var(--shadow);
+  background: var(--surface);
   text-align: center;
-  transition: transform 0.2s, box-shadow 0.2s;
-  animation: card-in 0.3s ease both;
 }
 
 .pokemon-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-hover);
+  border-color: var(--red);
 }
 
 .pokemon-card__id {
   position: absolute;
-  top: 12px;
-  right: 14px;
+  top: 8px;
+  right: 10px;
   color: var(--muted);
-  font-weight: 700;
   font-size: 0.85rem;
 }
 
-.pokemon-card__image {
-  display: grid;
-  place-items: center;
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--card-color-2) 35%, transparent) 0%, transparent 70%);
-}
-
 .pokemon-card__image img {
-  width: 110px;
-  height: 110px;
+  width: 96px;
+  height: 96px;
   object-fit: contain;
-  filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.2));
-  transition: transform 0.25s;
-}
-
-.pokemon-card:hover .pokemon-card__image img {
-  transform: scale(1.1);
 }
 
 .pokemon-card__name {
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 .pokemon-card__types {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .pokemon-card__stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 4px;
+  gap: 2px;
   width: 100%;
   margin: 6px 0 0;
-}
-
-.pokemon-card__stats div {
-  padding: 4px 2px;
-  border-radius: 8px;
-  background: var(--surface-2);
+  font-size: 0.8rem;
 }
 
 .pokemon-card__stats dt {
-  font-size: 0.62rem;
-  font-weight: 700;
+  font-size: 0.65rem;
   color: var(--muted);
-  letter-spacing: 0.3px;
 }
 
 .pokemon-card__stats dd {
   margin: 0;
-  font-weight: 700;
-  font-size: 0.9rem;
-}
-
-@keyframes card-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-}
-
-@media (max-width: 480px) {
-  .pokemon-card__image,
-  .pokemon-card__image img {
-    width: 88px;
-    height: 88px;
-  }
 }

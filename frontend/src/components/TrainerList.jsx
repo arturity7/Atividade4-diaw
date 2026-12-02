@@ -1,18 +1,14 @@
-import { formatId, handleImageError, pokemonImage, pokemonTypes, typeColor } from '../utils/pokemon'
+import { formatId, handleImageError, pokemonImage } from '../utils/pokemon'
 import '../css/Trainers.css'
 
 function TrainerCard({ trainer, onSelectPokemon }) {
   return (
     <article className="trainer-card">
       <header className="trainer-card__header">
-        <div className="trainer-card__avatar" aria-hidden="true">
-          {trainer.name.charAt(0)}
-        </div>
         <div>
           <h3>{trainer.name}</h3>
           <p className="trainer-card__badges" title={`${trainer.badges} insígnias`}>
-            {trainer.badges > 0 ? '🏅'.repeat(Math.min(trainer.badges, 9)) : 'Nenhuma insígnia'}
-            <span>{trainer.badges} insígnia{trainer.badges === 1 ? '' : 's'}</span>
+            {trainer.badges} insígnia{trainer.badges === 1 ? '' : 's'}
           </p>
         </div>
       </header>
@@ -26,7 +22,6 @@ function TrainerCard({ trainer, onSelectPokemon }) {
               <button
                 type="button"
                 onClick={() => onSelectPokemon(pokemon)}
-                style={{ '--slot-color': typeColor(pokemonTypes(pokemon)[0]) }}
                 title={`${formatId(pokemon.id)} ${pokemon.name}`}
               >
                 <img src={pokemonImage(pokemon)} alt="" loading="lazy" onError={handleImageError} />

@@ -18,14 +18,14 @@ function Header({ view, onChangeView, theme, onToggleTheme, trainerCount }) {
           className={view === 'pokedex' ? 'active' : ''}
           onClick={() => onChangeView('pokedex')}
         >
-          🐾 Pokémon
+          Pokémon
         </button>
         <button
           type="button"
           className={view === 'trainers' ? 'active' : ''}
           onClick={() => onChangeView('trainers')}
         >
-          🧑‍🚀 Treinadores {trainerCount > 0 && <span className="header__count">{trainerCount}</span>}
+          Treinadores {trainerCount > 0 && <span className="header__count">{trainerCount}</span>}
         </button>
       </nav>
 
@@ -36,7 +36,7 @@ function Header({ view, onChangeView, theme, onToggleTheme, trainerCount }) {
         aria-label={theme === 'dark' ? 'Usar tema claro' : 'Usar tema escuro'}
         title={theme === 'dark' ? 'Tema claro' : 'Tema escuro'}
       >
-        {theme === 'dark' ? '☀️' : '🌙'}
+        {theme === 'dark' ? 'Tema claro' : 'Tema escuro'}
       </button>
     </header>
   )

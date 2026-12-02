@@ -3,7 +3,6 @@ import '../css/SearchBar.css'
 function SearchBar({ value, onChange }) {
   return (
     <div className="search-bar">
-      <span className="search-bar__icon" aria-hidden="true">🔎</span>
       <input
         type="search"
         placeholder="Pesquisar Pokémon por nome ou número..."

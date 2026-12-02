@@ -69,17 +69,17 @@ function PokemonDetails({ pokemon: initial, onClose, onEdit, onDelete }) {
 
           {error && <p className="form-error">{error}</p>}
 
-          <h3>📊 Atributos</h3>
+          <h3>Atributos</h3>
           <div className="details__stats">
-            {STATS.map(({ key, label, icon }) => (
-              <StatBar key={key} label={label} icon={icon} value={pokemon[key]} />
+            {STATS.map(({ key, label }) => (
+              <StatBar key={key} label={label} value={pokemon[key]} />
             ))}
           </div>
           <p className="details__total">
             Total: <strong>{totalStats(pokemon)}</strong>
           </p>
 
-          <h3>🧑‍🚀 Treinadores</h3>
+          <h3>Treinadores</h3>
           {trainers === null && !error && <p className="muted">Carregando...</p>}
           {trainers?.length === 0 && <p className="muted">Nenhum treinador possui este Pokémon.</p>}
           {trainers?.length > 0 && (
@@ -88,7 +88,7 @@ function PokemonDetails({ pokemon: initial, onClose, onEdit, onDelete }) {
                 const count = trainer.pokemonIds.filter((id) => id === pokemon.id).length
                 return (
                   <li key={trainer.id}>
-                    {trainer.name} <span className="muted">🏅 {trainer.badges}</span>
+                    {trainer.name} <span className="muted">({trainer.badges} insígnias)</span>
                     {count > 1 && <span className="details__qty">×{count}</span>}
                   </li>
                 )
@@ -98,10 +98,10 @@ function PokemonDetails({ pokemon: initial, onClose, onEdit, onDelete }) {
 
           <div className="details__actions">
             <button type="button" className="btn btn--ghost" onClick={() => onEdit(pokemon)}>
-              ✏️ Editar
+              Editar
             </button>
             <button type="button" className="btn btn--danger" onClick={() => onDelete(pokemon)}>
-              🗑️ Excluir
+              Excluir
             </button>
           </div>
         </div>

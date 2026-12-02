@@ -1,28 +1,21 @@
 .type-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .type-filter__chip {
-  --type-color: var(--red);
-  padding: 6px 13px;
-  border-radius: 999px;
-  border: 2px solid var(--type-color);
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
   background: var(--surface);
   font-size: 0.85rem;
-  font-weight: 600;
-  transition: background 0.15s, color 0.15s, transform 0.15s;
-}
-
-.type-filter__chip:hover {
-  transform: translateY(-1px);
 }
 
 .type-filter__chip.active {
-  background: var(--type-color);
+  background: var(--type-color, var(--red));
+  border-color: var(--type-color, var(--red));
   color: #fff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 .toolbar {
@@ -30,33 +23,31 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 20px;
+  gap: 10px;
+  margin-bottom: 16px;
 }
 
 .toolbar__count {
   color: var(--muted);
-  font-weight: 600;
 }
 
 .toolbar__actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .toolbar__sort {
   display: flex;
   align-items: center;
-  gap: 8px;
-  color: var(--muted);
+  gap: 6px;
   font-size: 0.9rem;
 }
 
 .toolbar__sort select {
-  padding: 8px 12px;
-  border-radius: 999px;
+  padding: 6px 8px;
   border: 1px solid var(--border);
+  border-radius: var(--radius);
   background: var(--surface);
 }

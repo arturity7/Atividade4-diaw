@@ -1,56 +1,30 @@
 .trainer-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
 }
 
 .trainer-card {
-  padding: 18px;
+  padding: 14px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
-  box-shadow: var(--shadow);
-  animation: card-in 0.3s ease both;
 }
 
 .trainer-card__header {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 14px;
-}
-
-.trainer-card__avatar {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #e3350d, #f7d02c);
-  color: #fff;
-  font-size: 1.4rem;
-  font-weight: 800;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 10px;
 }
 
 .trainer-card__badges {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin: 4px 0 0;
-  font-size: 0.85rem;
-}
-
-.trainer-card__badges span {
+  margin: 2px 0 0;
   color: var(--muted);
+  font-size: 0.85rem;
 }
 
 .trainer-card__team {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+  gap: 6px;
   padding: 0;
   margin: 0;
   list-style: none;
@@ -61,27 +35,19 @@
   flex-direction: column;
   align-items: center;
   width: 100%;
-  padding: 6px 4px;
+  padding: 4px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--slot-color) 16%, var(--surface));
+  border-radius: var(--radius);
+  background: var(--surface);
   font-size: 0.75rem;
-  font-weight: 600;
-  transition: transform 0.15s;
 }
 
 .trainer-card__team button:hover {
-  transform: translateY(-3px);
+  border-color: var(--red);
 }
 
 .trainer-card__team img {
   width: 56px;
   height: 56px;
   object-fit: contain;
-}
-
-@media (max-width: 380px) {
-  .trainer-list {
-    grid-template-columns: 1fr;
-  }
 }

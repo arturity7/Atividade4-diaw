@@ -9,7 +9,7 @@ function Toast({ message, type = 'success', onDone }) {
 
   return (
     <div className={`toast toast--${type}`} role="status">
-      {type === 'success' ? '✅' : '⚠️'} {message}
+      {message}
     </div>
   )
 }

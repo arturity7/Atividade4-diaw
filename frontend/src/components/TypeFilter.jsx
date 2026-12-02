@@ -1,4 +1,4 @@
-import { TYPE_ICONS, typeColor } from '../utils/pokemon'
+import { typeColor } from '../utils/pokemon'
 import '../css/Filters.css'
 
 function TypeFilter({ types, selected, onSelect }) {
@@ -20,7 +20,7 @@ function TypeFilter({ types, selected, onSelect }) {
           onClick={() => onSelect(selected === type.name ? '' : type.name)}
           aria-pressed={selected === type.name}
         >
-          {TYPE_ICONS[type.name]} {type.name}
+          {type.name}
         </button>
       ))}
     </div>

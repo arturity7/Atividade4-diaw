@@ -26,13 +26,13 @@ function Toolbar({ sortBy, direction, onSortChange, onDirectionToggle, onRandom,
           title={direction === 'asc' ? 'Crescente' : 'Decrescente'}
           aria-label={direction === 'asc' ? 'Ordem crescente' : 'Ordem decrescente'}
         >
-          {direction === 'asc' ? '⬆️' : '⬇️'}
+          {direction === 'asc' ? '↑' : '↓'}
         </button>
         <button type="button" className="btn btn--ghost" onClick={onRandom} disabled={!resultCount}>
-          🎲 Aleatório
+          Aleatório
         </button>
         <button type="button" className="btn btn--primary" onClick={onCreate}>
-          ➕ Novo Pokémon
+          Novo Pokémon
         </button>
       </div>
     </div>

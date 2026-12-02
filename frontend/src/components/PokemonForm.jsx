@@ -86,7 +86,7 @@ function PokemonForm({ pokemon, types, onSubmit, onClose }) {
   return (
     <Modal title={isEdit ? `Editar ${pokemon.name}` : 'Novo Pokémon'} onClose={onClose} size="lg" accent={typeColor(form.type1)}>
       <form className="pokemon-form" onSubmit={handleSubmit} noValidate>
-        <h2>{isEdit ? `✏️ Editar ${pokemon.name}` : '➕ Novo Pokémon'}</h2>
+        <h2>{isEdit ? `Editar ${pokemon.name}` : 'Novo Pokémon'}</h2>
 
         <div className="pokemon-form__grid">
           <div className="pokemon-form__preview" style={{ '--preview-color': typeColor(form.type1) }}>
@@ -150,11 +150,11 @@ function PokemonForm({ pokemon, types, onSubmit, onClose }) {
         </div>
 
         <fieldset className="pokemon-form__stats">
-          <legend>📊 Atributos</legend>
-          {STATS.map(({ key, label, icon }) => (
+          <legend>Atributos</legend>
+          {STATS.map(({ key, label }) => (
             <label key={key} className="pokemon-form__stat">
               <span>
-                {icon} {label}
+                {label}
               </span>
               <input type="range" min="1" max={MAX_STAT} value={form[key]} onChange={update(key)} aria-label={label} />
               <input type="number" min="1" max={MAX_STAT} value={form[key]} onChange={update(key)} aria-label={`${label} (valor)`} />
